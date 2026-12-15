@@ -1,21 +1,158 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" data-bs-theme="dark">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My first Vue page</title>
-  <link rel="stylesheet" href="css/style.css?version=0.1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/profile.css?version=0.1">
+  <link rel="stylesheet" href="css/css-grid.css?version=0.1">
+  <link rel="stylesheet" href="css/flexbox.css?version=0.1">
+  <link rel="stylesheet" href="css/responsive.css?version=0.1">
+  <link rel="stylesheet" href="css/style.css?version=0.2">
 </head>
 <body>
 
-<h1>Vue Example</h1>
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
+    <div class="container-fluid px-3 px-lg-5">
+      <a class="navbar-brand fw-bold" href="#">Jesmark</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#goals">Goals</a></li>
+          <li class="nav-item"><a class="nav-link" href="#links">Links</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+  <header class="hero text-white py-5">
+    <div class="container-fluid px-3 px-lg-5 py-lg-5">
+      <h1 class="display-3 fw-bold">Personal <span class="text-accent">Profile</span><br>Web Page</h1>
+      <p class="lead mb-0">BSCS-SS Student · Web Developer · Asia Pacific College</p>
+    </div>
+  </header>
 
-<div id="app">
-  {{ message }}
-</div>
+  <main class="container-fluid px-3 px-lg-5 my-4">
 
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-<script src="js/vue.js"></script>
+    <section id="vue" class="card shadow-sm mb-4">
+      <div class="card-body p-4">
+        <h2 class="section-title">Vue Example</h2>
+        <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+        <div id="app">
+          {{ message }}
+        </div>
+      </div>
+    </section>
 
+    <section id="about" class="card shadow-sm mb-4">
+      <div class="card-body p-4">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-md-4 col-lg-3 text-center">
+            <img src="IMG_0726.JPG" alt="Jesmark David C. Presbitero" class="profile-img">
+          </div>
+          <div class="col-12 col-md-8 col-lg-9">
+            <h2 class="section-title">About Me</h2>
+            <div class="row g-3">
+              <div class="col-12 col-sm-6">
+                <div class="info-tile text-break"><small>Name</small>Jesmark David C. Presbitero</div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="info-tile"><small>Instagram</small><a href="https://www.instagram.com/jyc_mrk/" target="_blank">@jyc_mrk</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="card shadow-sm mb-4">
+      <div class="card-body p-4">
+        <h2 class="section-title">Education</h2>
+        <div class="table-responsive">
+          <table class="table table-striped table-bordered align-middle mb-0">
+            <thead class="table-dark">
+              <tr><th style="width: 25%;">Field</th><th>Details</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="fw-semibold">School</td>
+                <td><a href="https://www.apc.edu.ph" target="_blank">Asia Pacific College</a>, Makati</td>
+              </tr>
+              <tr>
+                <td class="fw-semibold">Course</td>
+                <td>BSCS-SS (Bachelor of Science in Computer Science)</td>
+              </tr>
+              <tr>
+                <td class="fw-semibold">IT Experience</td>
+                <td>Web Developer — Project: E-ksena</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="row g-4 mb-4">
+      <section id="hobbies" class="col-12 col-lg-4">
+        <div class="card shadow-sm h-100">
+          <div class="card-body p-4">
+            <h2 class="section-title">Hobbies &amp; Interests</h2>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Driving</li>
+              <li class="list-group-item">Gaming</li>
+              <li class="list-group-item">Badminton</li>
+              <li class="list-group-item">Cinematography</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="col-12 col-lg-4">
+        <div class="card shadow-sm h-100">
+          <div class="card-body p-4">
+            <h2 class="section-title">Skills</h2>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">HTML &amp; CSS</li>
+              <li class="list-group-item">Web Development</li>
+              <li class="list-group-item">Video Production</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="goals" class="col-12 col-lg-4">
+        <div class="card shadow-sm h-100">
+          <div class="card-body p-4">
+            <h2 class="section-title">Goals / Dreams</h2>
+            <blockquote class="blockquote mb-0">
+              <p>"Make my parents proud."</p>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="links" class="card shadow-sm mb-4">
+      <div class="card-body p-4">
+        <h2 class="section-title">Links</h2>
+        <div class="d-flex flex-column flex-sm-row gap-2">
+          <a class="btn btn-primary px-4" href="https://www.instagram.com/jyc_mrk/" target="_blank">Instagram</a>
+          <a class="btn btn-outline-primary px-4" href="https://www.linkedin.com/in/jesmark-presbitero-b0119528a/" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="js/vue.js"></script>
 </body>
 </html>

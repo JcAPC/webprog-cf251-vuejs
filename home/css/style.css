@@ -22,3 +22,20 @@
   color: #000;
   border-radius: 0.6rem;
 }
+
+#app-vfor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  background-color: lightgreen;
+  padding: 12px;
+  border-radius: 0.6rem;
+}
+
+#app-vfor img {
+  width: 80px;
+  height: 80px;
+  background: #fff;
+  padding: 6px;
+  border-radius: 0.5rem;
+}

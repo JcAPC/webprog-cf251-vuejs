@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="css/css-grid.css?version=0.1">
   <link rel="stylesheet" href="css/flexbox.css?version=0.1">
   <link rel="stylesheet" href="css/responsive.css?version=0.1">
-  <link rel="stylesheet" href="css/style.css?version=0.3">
+  <link rel="stylesheet" href="css/style.css?version=0.4">
 </head>
 <body>
 
@@ -18,6 +18,12 @@
     <p class="vue-text">The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
     <div id="app">
       {{ message }}
+    </div>
+
+    <h2 class="vue-title mt-4">v-for Directive Example</h2>
+    <p class="vue-text">Using v-for to create one &lt;img&gt; tag for each image in the 'manyFoods' array.</p>
+    <div id="app-vfor">
+      <img v-for="x in manyFoods" v-bind:src="x" alt="Food">
     </div>
   </div>
 

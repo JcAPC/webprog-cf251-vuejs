@@ -9,9 +9,17 @@
   <link rel="stylesheet" href="css/css-grid.css?version=0.1">
   <link rel="stylesheet" href="css/flexbox.css?version=0.1">
   <link rel="stylesheet" href="css/responsive.css?version=0.1">
-  <link rel="stylesheet" href="css/style.css?version=0.2">
+  <link rel="stylesheet" href="css/style.css?version=0.3">
 </head>
 <body>
+
+  <div id="vue-example" class="container-fluid px-3 px-lg-5 py-4">
+    <h1 class="vue-title">Vue Example</h1>
+    <p class="vue-text">The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+    <div id="app">
+      {{ message }}
+    </div>
+  </div>
 
   <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
     <div class="container-fluid px-3 px-lg-5">
@@ -41,15 +49,6 @@
 
   <main class="container-fluid px-3 px-lg-5 my-4">
 
-    <section id="vue" class="card shadow-sm mb-4">
-      <div class="card-body p-4">
-        <h2 class="section-title">Vue Example</h2>
-        <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
-        <div id="app">
-          {{ message }}
-        </div>
-      </div>
-    </section>
 
     <section id="about" class="card shadow-sm mb-4">
       <div class="card-body p-4">

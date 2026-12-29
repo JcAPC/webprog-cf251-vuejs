@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jesmark Presbitero - Introduction</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=35">
+  <style>
+    body, h1, h2, .navbar-brand { font-family: "Poppins", system-ui, sans-serif; }
+    .hero-btns .btn { border-radius: 999px; }
+    .project-tag { background: var(--surface-2); border: 1px solid var(--accent); color: var(--accent-soft); }
+    footer { margin-top: 2rem; padding: 1.5rem 0; text-align: center; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
+    <div class="container-fluid px-3 px-lg-5">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="music-player" class="music-player nav-player" aria-label="Music player">
+        <button id="mp-play" class="mp-play" aria-label="Play"><i class="bi bi-play-fill"></i></button>
+        <div class="mp-info">
+          <span class="mp-title">Robbers (Instrumental)</span>
+          <span class="mp-artist">The 1975</span>
+        </div>
+        <div class="mp-eq" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <div class="mp-volume-row">
+          <i id="mp-vol-icon" class="bi bi-volume-down-fill" role="button" aria-label="Mute"></i>
+          <input id="mp-volume" type="range" min="0" max="100" value="40" aria-label="Volume">
+        </div>
+        <div id="mp-yt" class="mp-yt"></div>
+      </div>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#goals">Goals</a></li>
+          <li class="nav-item"><a class="nav-link" href="#links">Links</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero text-white py-5">
+    <div class="container-fluid px-3 px-lg-5 py-lg-4">
+     <div class="row align-items-center g-4">
+      <div class="col-12 col-lg-6">
+      <h1 class="display-3 fw-bold">Personal <span class="text-accent">Profile</span><br>Web Page</h1>
+      <p class="lead mb-4">BSCS-SS Student · Web Developer · Asia Pacific College</p>
+      <div class="hero-btns d-flex flex-column flex-sm-row gap-2">
+        <a class="btn btn-primary px-4" href="#projects">View my projects</a>
+        <a class="btn btn-outline-light px-4" href="mailto:jcpresbitero@student.apc.edu.ph">Email me</a>
+      </div>
+      </div>
+      <div class="col-12 col-lg-6 align-self-end">
+        <div class="hero-photo">
+          <div class="hero-photo-frame"><img src="img/hero-car.webp" alt="Jesmark in front of his car"></div>
+        </div>
+      </div>
+     </div>
+    </div>
+  </header>
+
+  <main class="container-fluid px-3 px-lg-5 my-4">
+
+    <section id="about" class="card shadow-sm mb-4 about-card">
+      <div class="card-body p-4 p-lg-5">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-12 col-lg-5">
+            <h2 class="section-title">About Me</h2>
+            <h3 class="about-name">Jesmark David C. <span class="text-accent">Presbitero</span></h3>
+            <p class="about-sub">22 · Eldest son · From Sta. Cruz, Lubao, Pampanga</p>
+            <div class="about-socials">
+              <a class="social-pill" href="https://www.instagram.com/jyc_mrk/" target="_blank"><i class="bi bi-instagram"></i> @jyc_mrk</a>
+              <a class="social-pill" href="https://www.linkedin.com/in/jesmark-presbitero-b0119528a/" target="_blank"><i class="bi bi-linkedin"></i> LinkedIn</a>
+              <a class="social-pill" href="mailto:jcpresbitero@student.apc.edu.ph"><i class="bi bi-envelope-fill"></i> Email</a>
+            </div>
+          </div>
+          <div class="col-12 col-lg-7">
+            <div class="fact-grid">
+              <div class="fact" tabindex="0">
+                <span class="fact-icon"><i class="bi bi-cake2-fill"></i></span>
+                <div><small>Age</small>22 years old</div>
+                <span class="fact-pop" role="tooltip"><img src="img/about-age.webp?v=2" alt="That's me, 22 years old" loading="lazy"><span class="pop-cap">That's me, 22 years old</span></span>
+              </div>
+              <div class="fact" tabindex="0">
+                <span class="fact-icon"><i class="bi bi-house-door-fill"></i></span>
+                <div><small>Home</small>Sta. Cruz, Lubao, Pampanga</div>
+                <span class="fact-pop" role="tooltip"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jf09884Lubao_Santa_Cruz_Church_Pampangafvf_01.JPG?width=640" alt="Sta. Cruz Parish (Holy Cross Parish Church), Lubao" loading="lazy"><span class="pop-cap">Sta. Cruz Parish, Lubao</span><span class="pop-credit">Photo: Wikimedia Commons</span></span>
+              </div>
+              <div class="fact" tabindex="0">
+                <span class="fact-icon"><i class="bi bi-mortarboard-fill"></i></span>
+                <div><small>Senior High</small>Guagua National College</div>
+                <span class="fact-pop" role="tooltip"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/8176Guagua_National_Colleges_01.jpg?width=640" alt="Guagua National Colleges" loading="lazy"><span class="pop-cap">Guagua National Colleges</span><span class="pop-credit">Photo: Wikimedia Commons (CC0)</span></span>
+              </div>
+              <div class="fact" tabindex="0">
+                <span class="fact-icon"><i class="bi bi-people-fill"></i></span>
+                <div><small>Family</small>Eldest son</div>
+                <span class="fact-pop" role="tooltip"><img src="img/about-family.webp" alt="Jesmark, the eldest son" loading="lazy"><span class="pop-cap">The eldest son</span></span>
+              </div>
+              <div class="fact fact-wide" tabindex="0">
+                <span class="fact-icon"><i class="bi bi-envelope-fill"></i></span>
+                <div class="text-break"><small>Email</small><a href="mailto:jcpresbitero@student.apc.edu.ph">jcpresbitero@student.apc.edu.ph</a></div>
+                <span class="fact-pop fact-pop-li" role="tooltip">
+                  <span class="li-banner"></span>
+                  <span class="li-body">
+                    <img src="IMG_0726.JPG" alt="Jesmark" class="li-avatar">
+                    <span class="li-name">Jesmark David C. Presbitero</span>
+                    <span class="li-head">BSCS-SS Student · Web Developer · Asia Pacific College</span>
+                    <span class="li-loc">Lubao, Pampanga, Philippines</span>
+                    <a class="li-btn" href="https://www.linkedin.com/in/jesmark-presbitero-b0119528a/" target="_blank"><i class="bi bi-linkedin"></i> View on LinkedIn</a>
+                  </span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="card shadow-sm mb-4 edu-card">
+      <div class="card-body p-4 p-lg-5">
+        <h2 class="section-title">Education</h2>
+        <p class="edu-intro">My journey so far, from Pampanga to Makati.</p>
+
+        <ol class="edu-timeline">
+          <li class="edu-step">
+            <span class="edu-dot"><i class="bi bi-mortarboard-fill"></i></span>
+            <div class="edu-item">
+              <span class="edu-badge done"><i class="bi bi-check2"></i> Completed</span>
+              <small>Senior High School</small>
+              <h3>Guagua National College</h3>
+              <p class="edu-place"><i class="bi bi-geo-alt-fill"></i> Guagua, Pampanga</p>
+            </div>
+          </li>
+
+          <li class="edu-step">
+            <span class="edu-dot edu-dot-live"><i class="bi bi-building-fill"></i></span>
+            <div class="edu-item edu-item-current">
+              <span class="edu-badge live"><span class="pulse"></span> Currently studying</span>
+              <small>College</small>
+              <h3><a href="https://www.apc.edu.ph" target="_blank">Asia Pacific College</a></h3>
+              <p class="edu-course">BSCS-SS · Bachelor of Science in Computer Science</p>
+              <p class="edu-place"><i class="bi bi-geo-alt-fill"></i> Makati City</p>
+            </div>
+          </li>
+
+          <li class="edu-step">
+            <span class="edu-dot"><i class="bi bi-code-slash"></i></span>
+            <div class="edu-item">
+              <span class="edu-badge exp"><i class="bi bi-briefcase-fill"></i> IT Experience</span>
+              <small>Full Stack Web Developer &amp; QA</small>
+              <h3>Project: E-ksena</h3>
+              <p class="edu-place"><a href="#projects">See my projects <i class="bi bi-arrow-right"></i></a></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects" class="card shadow-sm mb-4 proj-card">
+      <div class="card-body p-4 p-lg-5">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="proj-head">
+          <div class="proj-logo"><i class="bi bi-camera-reels-fill"></i></div>
+          <div>
+            <h3 class="proj-title">E-<span class="text-accent">ksena</span></h3>
+            <p class="proj-full">An AI-powered emergency dispatch system for Makati City. Citizens send a short video, AI figures out what kind of emergency it is, and the right responders see it live on their dashboard.</p>
+            <div class="proj-tags">
+              <span class="proj-tag role"><i class="bi bi-person-badge-fill"></i> Role: Full Stack Web Developer &amp; QA</span>
+              <span class="proj-tag"><i class="bi bi-people-fill"></i> Team ALT_RUN · Asia Pacific College</span>
+              <span class="proj-tag sdg">SDG 3 · Good Health</span>
+              <span class="proj-tag sdg">SDG 11 · Safer Cities</span>
+            </div>
+          </div>
+          <div class="sdg-tiles" aria-label="Sustainable Development Goals 3 and 11">
+            <div class="sdg-tile sdg-3">
+              <span class="sdg-num">3</span>
+              <span class="sdg-name">Good health and well-being</span>
+              <i class="bi bi-heart-pulse"></i>
+            </div>
+            <div class="sdg-tile sdg-11">
+              <span class="sdg-num">11</span>
+              <span class="sdg-name">Sustainable cities and communities</span>
+              <i class="bi bi-buildings"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-problem">
+          <div class="proj-stat">
+            <span class="num">15–30<small>min</small></span>
+            <span class="lbl">average EMS response time in the Philippines</span>
+          </div>
+          <div class="proj-vs">vs</div>
+          <div class="proj-stat goal">
+            <span class="num">8<small>min</small></span>
+            <span class="lbl">international standard</span>
+          </div>
+          <p class="proj-problem-text">Emergency hotlines are slow, manual and give responders no visual context. E-ksena lets a citizen report an emergency with <strong>one tap of a video button</strong>, so responders see what's happening and where, right away.</p>
+        </div>
+
+        <h4 class="proj-sub">How it works</h4>
+        <div class="proj-flow">
+          <div class="flow-step"><i class="bi bi-phone-fill"></i><span>Citizen app</span><small>sends video + location</small></div>
+          <i class="bi bi-arrow-right flow-arrow"></i>
+          <div class="flow-step"><i class="bi bi-cpu-fill"></i><span>AI analysis</span><small>detects the service needed</small></div>
+          <i class="bi bi-arrow-right flow-arrow"></i>
+          <div class="flow-step"><i class="bi bi-database-fill-gear"></i><span>Auto report</span><small>database trigger creates it</small></div>
+          <i class="bi bi-arrow-right flow-arrow"></i>
+          <div class="flow-step hot"><i class="bi bi-display-fill"></i><span>Responder dashboard</span><small>Match → Accept → Done</small></div>
+        </div>
+
+        <div class="proj-roles">
+          <span class="role-chip med"><i class="bi bi-heart-pulse-fill"></i> Medical</span>
+          <span class="role-chip fire"><i class="bi bi-fire"></i> Firefighter</span>
+          <span class="role-chip pol"><i class="bi bi-shield-fill"></i> Police</span>
+        </div>
+
+        <h4 class="proj-sub">Responder dashboard features</h4>
+        <div class="proj-features">
+          <div class="proj-feature"><i class="bi bi-map-fill"></i><h5>Live dispatch map</h5><p>Markers for waiting and active calls, live traffic, and a driving route from the responder's GPS with distance and ETA.</p></div>
+          <div class="proj-feature"><i class="bi bi-intersect"></i><h5>Duplicate grouping</h5><p>Same type, within 150 m and 30 minutes, becomes one card, so accepting it answers every caller at once.</p></div>
+          <div class="proj-feature"><i class="bi bi-lightning-charge-fill"></i><h5>Realtime updates</h5><p>The screen refreshes the moment any report changes, with no reloading needed.</p></div>
+          <div class="proj-feature"><i class="bi bi-arrow-left-right"></i><h5>Reassign calls</h5><p>A call sent to the wrong service can be handed over and moves to their dashboard.</p></div>
+          <div class="proj-feature"><i class="bi bi-telephone-inbound-fill"></i><h5>Phone call intake</h5><p>Log calls that come in by phone: type, a spot tapped on the map, number and message.</p></div>
+        </div>
+
+        <h4 class="proj-sub">Gallery</h4>
+        <div class="cf reveal" id="eksena-gallery" tabindex="0" aria-roledescription="carousel">
+          <div class="cf-ambient" aria-hidden="true"></div>
+          <div class="cf-stage">
+            <figure class="cf-slide" data-tag="Live app" data-cap="Responder dashboard: a medical emergency with the caller's video, route and ETA"><img src="img/eksena/live-dashboard.webp" alt="Responder dashboard: a medical emergency with the caller's video, route and ETA" loading="lazy" draggable="false"></figure>
+            <figure class="cf-slide" data-tag="Field test" data-cap="Field testing the dashboard with a medic"><img src="img/eksena/live-field.webp" alt="Field testing the dashboard with a medic" loading="lazy" draggable="false"></figure>
+            <figure class="cf-slide" data-tag="Live app" data-cap="Citizen app: live distance to the responder"><img src="img/eksena/live-mobile.webp" alt="Citizen app: live distance to the responder" loading="lazy" draggable="false"></figure>
+            <figure class="cf-slide" data-tag="Wireframe" data-cap="UI sketch of the web responder dashboard"><img src="img/eksena/web-report.webp" alt="UI sketch of the web responder dashboard" loading="lazy" draggable="false"></figure>
+            <figure class="cf-slide" data-tag="Wireframe" data-cap="Mobile login"><img src="img/eksena/m-login.webp" alt="Mobile login" loading="lazy" draggable="false"></figure>
+            <figure class="cf-slide" data-tag="Wireframe" data-cap="Mobile home"><img src="img/eksena/m-home.webp" alt="Mobile home" loading="lazy" draggable="false"></figure>
+            <figure class="cf-slide" data-tag="Wireframe" data-cap="Emergency camera"><img src="img/eksena/m-record.webp" alt="Emergency camera" loading="lazy" draggable="false"></figure>
+            <figure class="cf-slide" data-tag="Wireframe" data-cap="Report sent"><img src="img/eksena/m-sent.webp" alt="Report sent" loading="lazy" draggable="false"></figure>
+            <figure class="cf-slide" data-tag="Wireframe" data-cap="UI sketch of the web report database"><img src="img/eksena/web-timeline.webp" alt="UI sketch of the web report database" loading="lazy" draggable="false"></figure>
+          </div>
+          <button class="cf-nav prev" aria-label="Previous photo"><i class="bi bi-chevron-left"></i></button>
+          <button class="cf-nav next" aria-label="Next photo"><i class="bi bi-chevron-right"></i></button>
+          <div class="cf-hud">
+            <span class="cf-tag" id="cf-tag">Live app</span>
+            <span class="cf-count"><b id="cf-num">01</b> / 09</span>
+          </div>
+          <div class="cf-progress"><span id="cf-bar"></span></div>
+        </div>
+        <p class="cf-cap" id="cf-cap">Responder dashboard: a medical emergency with the caller's video, route and ETA</p>
+        <div class="cf-thumbs">
+            <button class="cf-thumb" aria-label="Show photo 1"><img src="img/eksena/live-dashboard.webp" alt="" loading="lazy"></button>
+            <button class="cf-thumb" aria-label="Show photo 2"><img src="img/eksena/live-field.webp" alt="" loading="lazy"></button>
+            <button class="cf-thumb" aria-label="Show photo 3"><img src="img/eksena/live-mobile.webp" alt="" loading="lazy"></button>
+            <button class="cf-thumb" aria-label="Show photo 4"><img src="img/eksena/web-report.webp" alt="" loading="lazy"></button>
+            <button class="cf-thumb" aria-label="Show photo 5"><img src="img/eksena/m-login.webp" alt="" loading="lazy"></button>
+            <button class="cf-thumb" aria-label="Show photo 6"><img src="img/eksena/m-home.webp" alt="" loading="lazy"></button>
+            <button class="cf-thumb" aria-label="Show photo 7"><img src="img/eksena/m-record.webp" alt="" loading="lazy"></button>
+            <button class="cf-thumb" aria-label="Show photo 8"><img src="img/eksena/m-sent.webp" alt="" loading="lazy"></button>
+            <button class="cf-thumb" aria-label="Show photo 9"><img src="img/eksena/web-timeline.webp" alt="" loading="lazy"></button>
+        </div>
+        <div class="eg-lightbox" id="eg-lightbox" aria-hidden="true">
+          <button class="eg-close" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+          <img src="" alt="">
+        </div>
+
+        <h4 class="proj-sub">Built with</h4>
+        <div class="edu-chips proj-stack">
+          <span><i class="bi bi-phone-vibrate-fill"></i> Expo</span>
+          <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt=""> React Native Web</span>
+          <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt=""> TypeScript</span>
+          <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" alt=""> Supabase</span>
+          <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt=""> PostgreSQL</span>
+          <span><i class="bi bi-geo-alt-fill"></i> Google Maps JS API</span>
+          <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vercel/vercel-original.svg" alt=""> Vercel</span>
+        </div>
+
+        <div class="proj-footer">
+          <span class="proj-status"><span class="pulse"></span> Responder dashboard built · Makati City</span>
+          <div class="proj-links">
+            <a class="social-pill" href="https://github.com/JcAPC/eksena-webapp/blob/main/docs/MSYADD1/04%20Finals%20Deliverables/PBL-ALT_RUN-E-ksena-Finals-Paper.pdf" target="_blank"><i class="bi bi-file-earmark-text-fill"></i> Read the paper</a>
+            <a class="social-pill" href="https://github.com/JcAPC/eksena-webapp/blob/main/docs/MSYADD1/04%20Finals%20Deliverables/PPT-SSYADD-FINALS_ALT_RUN.pdf" target="_blank"><i class="bi bi-easel2-fill"></i> Slides</a>
+            <a class="social-pill" href="https://github.com/JcAPC/eksena-webapp" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hobbies" class="card shadow-sm mb-4 hobby-card">
+      <div class="card-body p-4 p-lg-5">
+        <h2 class="section-title">Hobbies &amp; Interests</h2>
+        <div class="hobby-also" role="tablist">
+          <button class="hobby-chip active" data-hobby="driving" role="tab" aria-selected="true"><i class="bi bi-car-front-fill"></i> Driving</button>
+          <button class="hobby-chip" data-hobby="gaming" role="tab" aria-selected="false"><i class="bi bi-controller"></i> Gaming</button>
+          <button class="hobby-chip" data-hobby="biking" role="tab" aria-selected="false"><i class="bi bi-bicycle"></i> Biking</button>
+          <button class="hobby-chip" data-hobby="cinematography" role="tab" aria-selected="false"><i class="bi bi-camera-reels-fill"></i> Cinematography</button>
+        </div>
+
+        <div class="hobby-panel active" data-panel="driving" role="tabpanel">
+        <div class="drive">
+          <div class="drive-intro">
+            <span class="drive-kicker"><i class="bi bi-speedometer2"></i> Main hobby</span>
+            <h3 class="drive-title">Life behind <span class="text-accent">the wheel</span></h3>
+            <p class="drive-text">I've been driving since 2022, and I've had the same car since 2022 too. That car has given me mixed experiences, from a blown tire on the road to bringing me to places I'd never been before.</p>
+          </div>
+        </div>
+
+        <h4 class="drive-sub"><i class="bi bi-signpost-split-fill"></i> Places my car brought me</h4>
+        <div class="trips">
+          <article class="trip">
+            <div class="trip-photo t-tanay trip-slides" data-interval="4000"><img class="ts-img on" src="img/trips/tanay-car.webp" alt="My car parked on a road in Tanay, Rizal" loading="lazy"><img class="ts-img" src="img/trips/tanay-view.webp" alt="Green mountains and cloudy sky in Tanay" loading="lazy"><video class="ts-img" src="img/trips/tanay-drive.mp4" poster="img/trips/tanay-drive-poster.webp" autoplay muted loop playsinline aria-label="Video of the mountain view in Tanay"></video><span class="trip-num">01</span><span class="ts-count"><i class="bi bi-images"></i> 3</span><div class="ts-dots"><button class="ts-dot on" aria-label="Photo 1"></button><button class="ts-dot" aria-label="Photo 2"></button><button class="ts-dot" aria-label="Video"></button></div></div>
+            <div class="trip-body">
+              <h5>Tanay, Rizal</h5>
+              <p>Winding mountain roads just east of Manila, with green ridges as far as you can see.</p>
+              <span class="trip-tag"><i class="bi bi-geo-alt-fill"></i> Rizal</span>
+            </div>
+          </article>
+          <article class="trip">
+            <div class="trip-photo t-atok trip-slides" data-interval="3200"><img class="ts-img on" src="img/trips/atok-car.webp" alt="My car at the Highest Point, Cattubo, Atok at night" loading="lazy"><img class="ts-img" src="img/trips/atok-sunrise.webp" alt="Sunrise over the Cordillera mountains" loading="lazy"><img class="ts-img" src="img/trips/atok-sign.webp" alt="The squad at the Highest Point" loading="lazy"><img class="ts-img" src="img/trips/atok-view.webp" alt="The view from the deck" loading="lazy"><span class="trip-num">02</span><span class="ts-count"><i class="bi bi-images"></i> 4</span><div class="ts-dots"><button class="ts-dot on" aria-label="Photo 1"></button><button class="ts-dot" aria-label="Photo 2"></button><button class="ts-dot" aria-label="Photo 3"></button><button class="ts-dot" aria-label="Photo 4"></button></div></div>
+            <div class="trip-body">
+              <h5>Highest Point, Atok, Benguet</h5>
+              <p>Drove up Halsema Highway with friends to the Highest Point, 7,400 ft above sea level. We caught the sunrise over the Cordilleras.</p>
+              <span class="trip-tag"><i class="bi bi-arrow-up-right-circle-fill"></i> 7,400 ft</span>
+            </div>
+          </article>
+          <article class="trip">
+            <div class="trip-photo t-batangas trip-slides" data-interval="4500"><video class="ts-img on" src="img/trips/batangas-drive.mp4" poster="img/trips/batangas-drive-poster.webp" autoplay muted loop playsinline aria-label="Driving through a mountain town in Batangas"></video><img class="ts-img" src="img/trips/batangas-mountain.webp" alt="Mountain with a cloud cap over a Batangas town" loading="lazy"><img class="ts-img" src="img/trips/batangas-lake.webp" alt="Lake view from above in Batangas" loading="lazy"><span class="trip-num">03</span><span class="ts-count"><i class="bi bi-play-circle-fill"></i> 3</span><div class="ts-dots"><button class="ts-dot on" aria-label="Video"></button><button class="ts-dot" aria-label="Photo 2"></button><button class="ts-dot" aria-label="Photo 3"></button></div></div>
+            <div class="trip-body">
+              <h5>Batangas</h5>
+              <p>A long drive south past mountain towns, with a cloud-capped peak and a calm lake view from above.</p>
+              <span class="trip-tag"><i class="bi bi-geo-alt-fill"></i> Southern Luzon</span>
+            </div>
+          </article>
+          <article class="trip trip-warn">
+            <div class="trip-photo t-tire trip-slides"><img class="ts-img on" src="img/trips/blown-tire.webp" alt="My blown tire with the jack set up for the change" loading="lazy"><span class="trip-num">!!</span></div>
+            <div class="trip-body">
+              <h5>The blown tire</h5>
+              <p>Not every trip goes smoothly. A tire blew out and shredded on the road, so I jacked up the car, swapped it and kept going.</p>
+              <span class="trip-tag"><i class="bi bi-tools"></i> Lesson learned</span>
+            </div>
+          </article>
+        </div>
+        </div>
+
+        <div class="hobby-panel" data-panel="gaming" role="tabpanel">
+        <div class="game" id="gaming" style="margin-top:0">
+          <div class="game-scan" aria-hidden="true"></div>
+          <div class="game-grid">
+            <div class="game-info">
+              <span class="drive-kicker game-kicker"><i class="bi bi-controller"></i> Favorite game</span>
+              <h3 class="game-title">CALL OF DUTY<span>: MOBILE</span></h3>
+              <p class="game-text">I started playing CODM back in 2018 and I'm still playing it today. It's my go-to game for ranked grinds, multiplayer with friends and battle royale drops.</p>
+
+              <div class="game-card">
+                <div class="gc-row"><span>Player since</span><b>2018</b></div>
+                <div class="gc-row"><span>Status</span><b class="gc-live"><span class="pulse"></span> Still playing</b></div>
+                <div class="gc-xp"><span style="--xp: 100%"></span></div>
+              </div>
+            </div>
+
+            <div class="game-screen">
+              <span class="hud-corner tl"></span><span class="hud-corner tr"></span><span class="hud-corner bl"></span><span class="hud-corner br"></span>
+              <div class="trip-photo trip-slides game-slides" data-interval="3500">
+                <img class="ts-img on" src="img/gaming/codm-1.webp" alt="My CODM lobby" loading="lazy">
+                <img class="ts-img" src="img/gaming/codm-2.webp" alt="My CODM lobby with an operator skin" loading="lazy">
+                <img class="ts-img" src="img/gaming/codm-3.webp" alt="My CODM lobby on the dam map" loading="lazy">
+                <img class="ts-img" src="img/gaming/codm-4.webp" alt="My CODM lobby with a silver-haired operator" loading="lazy">
+                <img class="ts-img" src="img/gaming/codm-5.webp" alt="My CODM lobby with the Chun-Li operator" loading="lazy">
+                <span class="trip-num game-rec"><span class="rec-dot"></span> LOBBY</span>
+                <span class="ts-count"><i class="bi bi-images"></i> 5</span>
+                <div class="ts-dots"><button class="ts-dot on" aria-label="Screenshot 1"></button><button class="ts-dot" aria-label="Screenshot 2"></button><button class="ts-dot" aria-label="Screenshot 3"></button><button class="ts-dot" aria-label="Screenshot 4"></button><button class="ts-dot" aria-label="Screenshot 5"></button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+
+        <div class="hobby-panel" data-panel="biking" role="tabpanel">
+          <div class="bike">
+            <div class="bike-info">
+              <span class="drive-kicker bike-kicker"><i class="bi bi-bicycle"></i> Two wheels</span>
+              <h3 class="drive-title">Biking kept me <span class="bike-accent">moving</span></h3>
+              <p class="drive-text">I first started biking back in Grade 6. It turned into a real hobby during the pandemic, when staying home was boring and making me lazy, so I got back on the bike and kept riding.</p>
+
+              <ol class="bike-timeline">
+                <li><span class="bt-dot"></span><div><b>Grade 6</b><small>First time on a bike</small></div></li>
+                <li><span class="bt-dot"></span><div><b>Pandemic</b><small>Rode to beat the boredom and laziness, and it stuck</small></div></li>
+                <li class="now"><span class="bt-dot"></span><div><b>Now</b><small>Still riding, now on a black Giant Talon</small></div></li>
+              </ol>
+            </div>
+
+            <div class="bike-mosaic">
+              <figure class="bm-item bm-video">
+                <video src="img/biking/ride-pov.mp4" poster="img/biking/ride-pov-poster.webp" autoplay muted loop playsinline aria-label="Riding POV along the seawall"></video>
+                <figcaption><i class="bi bi-play-circle-fill"></i> Ride POV</figcaption>
+              </figure>
+              <figure class="bm-item"><img src="img/biking/bike-seawall.webp" alt="My Giant Talon by the seawall" loading="lazy"><figcaption>By the seawall</figcaption></figure>
+              <figure class="bm-item"><img src="img/biking/bike-talon-night.webp" alt="My Giant Talon at night" loading="lazy"><figcaption>Night ride</figcaption></figure>
+              <figure class="bm-item"><img src="img/biking/bike-2021-sunset.webp" alt="Me with a blue Giant bike at sunset in 2021" loading="lazy"><figcaption>2021 · sunset ride</figcaption></figure>
+              <figure class="bm-item"><img src="img/biking/bike-2021-green.webp" alt="Me with my green bike in 2021" loading="lazy"><figcaption>2021 · pandemic rides</figcaption></figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="hobby-panel" data-panel="cinematography" role="tabpanel">
+          <div class="cine">
+            <div class="cine-head">
+              <span class="drive-kicker cine-kicker"><i class="bi bi-camera-reels-fill"></i> Since Grade 9</span>
+              <h3 class="drive-title">Capturing moments, <span class="cine-accent">made cinematic</span></h3>
+              <p class="drive-text">Since Grade 9, I've known I have something when it comes to filming. I just like capturing moments and making them cinematic to my eye, and maybe one day I can use them. These sample shots are my proof that I have the skills to be a filmmaker.</p>
+            </div>
+
+            <div class="reel" id="reel">
+              <div class="reel-bg" aria-hidden="true"></div>
+              <video id="reel-video" muted playsinline preload="metadata"></video>
+              <div class="reel-bars" aria-hidden="true"></div>
+              <div class="reel-grain" aria-hidden="true"></div>
+              <div class="reel-hud">
+                <span class="reel-rec"><span class="rec-dot"></span> REC</span>
+                <span class="reel-tc" id="reel-tc">00:00:00:00</span>
+              </div>
+              <div class="reel-title">
+                <span class="reel-no" id="reel-no">SHOT 01</span>
+                <span class="reel-name" id="reel-name">Waving flag</span>
+              </div>
+              <div class="reel-progress"><span id="reel-bar"></span></div>
+            </div>
+
+            <div class="reel-strip" role="list">
+              <button class="rs-item active" data-src="img/cine/flag.mp4" data-name="Waving flag" role="listitem"><img src="img/cine/flag.webp" alt="" loading="lazy"><span>01 · Flag</span></button>
+              <button class="rs-item" data-src="img/cine/building.mp4" data-name="Heritage building" role="listitem"><img src="img/cine/building.webp" alt="" loading="lazy"><span>02 · Building</span></button>
+              <button class="rs-item" data-src="img/cine/church.mp4" data-name="Church at night" role="listitem"><img src="img/cine/church.webp" alt="" loading="lazy"><span>03 · Church</span></button>
+              <button class="rs-item" data-src="img/cine/grass.mp4" data-name="Ground-level grass" role="listitem"><img src="img/cine/grass.webp" alt="" loading="lazy"><span>04 · Grass</span></button>
+              <button class="rs-item" data-src="img/cine/road.mp4" data-name="Tree tunnel road" role="listitem"><img src="img/cine/road.webp" alt="" loading="lazy"><span>05 · Road</span></button>
+              <button class="rs-item" data-src="img/cine/statue.mp4" data-name="Statue in the sun" role="listitem"><img src="img/cine/statue.webp" alt="" loading="lazy"><span>06 · Statue</span></button>
+              <button class="rs-item" data-src="img/cine/leaves.mp4" data-name="Leaves in the light" role="listitem"><img src="img/cine/leaves.webp" alt="" loading="lazy"><span>07 · Leaves</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="row g-4 mb-4">
+
+      <section id="skills" class="col-12 col-lg-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body p-4">
+            <h2 class="section-title">Skills</h2>
+            <div class="skill-list">
+              <div class="skill">
+                <span class="skill-icon"><i class="bi bi-filetype-html"></i></span>
+                <div class="skill-body">
+                  <h3>HTML &amp; CSS</h3>
+                  <p>Clean, responsive layouts with Flexbox, Grid and Bootstrap 5.</p>
+                </div>
+              </div>
+              <div class="skill">
+                <span class="skill-icon"><i class="bi bi-code-slash"></i></span>
+                <div class="skill-body">
+                  <h3>Web Development</h3>
+                  <p>Interactive pages with JavaScript and Vue.js, and full-stack work on E-ksena.</p>
+                </div>
+              </div>
+              <div class="skill">
+                <span class="skill-icon"><i class="bi bi-vector-pen"></i></span>
+                <div class="skill-body">
+                  <h3>UI/UX Developer</h3>
+                  <p>Designing screens people enjoy using, from wireframes to the finished interface.</p>
+                </div>
+              </div>
+            </div>
+            <div class="skill-tools">
+              <span class="skill-tools-label">Tools I use</span>
+              <div class="edu-chips">
+                <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt=""> HTML</span>
+                <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt=""> CSS</span>
+                <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg" alt=""> Bootstrap</span>
+                <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt=""> JavaScript</span>
+                <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vuejs/vuejs-original.svg" alt=""> Vue.js</span>
+                <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" alt=""> Figma</span>
+                <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="" class="inv"> GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="goals" class="col-12 col-lg-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body p-4">
+            <h2 class="section-title">Goals / Dreams</h2>
+            <div class="goal-top">
+              <span class="goal-rank"><i class="bi bi-star-fill"></i> #1 Priority</span>
+              <blockquote class="goal-quote">"Make my parents proud."</blockquote>
+              <p class="goal-why">As the eldest son, everything below leads back to this one.</p>
+            </div>
+
+            <ol class="goal-list">
+              <li class="goal">
+                <span class="goal-icon"><i class="bi bi-mortarboard-fill"></i></span>
+                <div class="goal-body"><h3>Graduate from APC</h3><p>Finish my BS Computer Science degree.</p></div>
+                <span class="goal-tag progress"><span class="pulse"></span> In progress</span>
+              </li>
+              <li class="goal">
+                <span class="goal-icon"><i class="bi bi-vector-pen"></i></span>
+                <div class="goal-body"><h3>Work as a UI/UX Developer</h3><p>Build interfaces people actually enjoy using.</p></div>
+                <span class="goal-tag progress"><span class="pulse"></span> In progress</span>
+              </li>
+              <li class="goal">
+                <span class="goal-icon"><i class="bi bi-broadcast"></i></span>
+                <div class="goal-body"><h3>Put E-ksena to real use</h3><p>See responders in Makati use it to save time and lives.</p></div>
+                <span class="goal-tag progress"><span class="pulse"></span> In progress</span>
+              </li>
+              <li class="goal">
+                <span class="goal-icon"><i class="bi bi-film"></i></span>
+                <div class="goal-body"><h3>Make my own short film</h3><p>Turn the shots I've been capturing since Grade 9 into a story.</p></div>
+                <span class="goal-tag dream"><i class="bi bi-stars"></i> Dream</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="links" class="card shadow-sm mb-4">
+      <div class="card-body p-4">
+        <h2 class="section-title">Links</h2>
+        <div class="d-flex flex-column flex-sm-row gap-2">
+          <a class="btn btn-primary px-4" href="https://www.instagram.com/jyc_mrk/" target="_blank">Instagram</a>
+          <a class="btn btn-outline-primary px-4" href="https://www.linkedin.com/in/jesmark-presbitero-b0119528a/" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/music.js?v=6"></script>
+  <script src="js/gallery.js?v=4"></script>
+  <script src="js/trips.js?v=4"></script>
+  <script src="js/hobbies.js?v=3"></script>
+  <script src="js/cine.js?v=1"></script>
+</body>
+</html>

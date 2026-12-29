@@ -1,0 +1,61 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto 120px auto;
+  gap: 4px;
+  background: linear-gradient(135deg, #1e90ff, #2471a3);
+  padding: 4px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(30, 144, 255, 0.25);
+}
+
+.grid-item {
+  background-color: #f1f1f1;
+  font-size: 30px;
+  text-align: center;
+  padding: 4px;
+  border-radius: 10px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.grid-item:hover {
+  background-color: #ffffff;
+  color: #2471a3;
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  grid-template-areas:
+    "about     about"
+    "education education"
+    "hobbies   skills"
+    "goals     goals"
+    "links     links";
+}
+
+#about     { grid-area: about; }
+#education { grid-area: education; }
+#hobbies   { grid-area: hobbies; }
+#skills    { grid-area: skills; }
+#goals     { grid-area: goals; }
+#links     { grid-area: links; }
+
+.page-grid > * {
+  margin: 0;
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .page-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "about"
+      "education"
+      "hobbies"
+      "skills"
+      "goals"
+      "links";
+  }
+}

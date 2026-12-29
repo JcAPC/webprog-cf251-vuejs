@@ -1,8 +1,7 @@
 <template>
-  <div v-on:click="countClicks">
+  <div>
     <h2>{{ name }}</h2>
     <p>{{ message }}</p>
-    <p id="blue">You have clicked me {{ clicks }} times.</p>
   </div>
 </template>
 
@@ -11,21 +10,10 @@ export default {
   data() {
     return {
       name: 'Driving',
-      message: 'I like road trips',
-      clicks: 0
-    }
-  },
-  methods: {
-    countClicks() {
-      this.clicks++;
+      message: 'I like road trips'
     }
   }
 }
 </script>
 
-<style>
-#blue {
-  font-weight: bold;
-  color: rgb(12, 60, 144);
-}
-</style>
+<style></style>

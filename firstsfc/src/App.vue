@@ -3,15 +3,6 @@
   <food-item/>
   <food-item/>
   <food-item/>
-
-  <h1>Hobbies</h1>
-  <hobby-item/>
-  <hobby-item/>
-  <hobby-item/>
-
-  <p>
-    <a href="/profile/index.html">Visit my Personal Profile Website &rarr;</a>
-  </p>
 </template>
 
 <script></script>

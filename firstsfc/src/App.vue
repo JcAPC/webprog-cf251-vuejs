@@ -3,6 +3,11 @@
   <food-item/>
   <food-item/>
   <food-item/>
+
+  <h1>Hobbies</h1>
+  <hobby-item/>
+  <hobby-item/>
+  <hobby-item/>
 </template>
 
 <script></script>
